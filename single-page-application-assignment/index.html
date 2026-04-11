@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly Dictionary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Wordly Dictionary</h1>
+            <p>Search for a word and get its meaning instantly :)</p>
+        </header>
+
+        <section class="search-section">
+            <form id="dictionary-form" aria-label="Dictionary search form">
+                <input
+                    type="text"
+                    id="word-input"
+                    placeholder="Enter a word..."
+                    aria-label="Enter a word"
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+
+            <button id="theme-btn" class="theme-btn">
+                Change theme
+            </button>
+        </section>
+
+        <section id="error-message" class="error hidden"></section>
+
+        <section id="result" class="result hidden">
+            <div class="word-header">
+                <h2 id="word-title"></h2>
+                <button id="save-btn" class="save-btn">Save Word</button>
+            </div>
+
+            <p><strong>Pronunciation:</strong> <span id="pronunciation"></span></p>
+            <p><strong>Part of Speech:</strong> <span id="part-of-speech"></span></p>
+            <p><strong>Definition:</strong> <span id="definition"></span></p>
+            <p><strong>Example:</strong> <span id="example"></span></p>
+            <p><strong>Synonyms:</strong> <span id="synonyms"></span></p>
+        </section>
+
+        <section class="saved-section">
+            <h3>Saved Words: </h3>
+            <ul id="saved-words"></ul>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
